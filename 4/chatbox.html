@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot de Servicios</title>
+    <link rel="stylesheet" href="chatbox.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h3>Chatbot de Servicios</h3>
+            <p>¡Hola! ¿En qué puedo ayudarte?</p>
+        </div>
+        <div class="help-tip" id="help-tip">
+            <span class="help-icon">💡</span>
+            <p>Por favor forma bien tu pregunta o busca una palabra relacionada (ej: mesa, flores, boda, decoración)</p>
+            <button class="close-help" id="close-help-btn">✕</button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot">¡Hola! Soy el chatbot de servicios. ¿Qué pregunta tienes?</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Escribe tu pregunta...">
+            <button id="send-btn">Enviar</button>
+        </div>
+        <div class="back-to-home">
+            <a href="../index.html" class="btn-home">🏠 Volver al inicio</a>
+        </div>
+    </div>
+
+    <script src="chatbox.js"></script>
+</body>
+</html>
